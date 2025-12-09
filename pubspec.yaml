@@ -1,0 +1,44 @@
+name: dacn_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  firebase_core:
+  firebase_auth:
+  cloud_firestore:
+  intl: ^0.20.2
+  fl_chart: ^1.1.1
+  shared_preferences: ^2.5.3
+  provider: ^6.0.5
+  cupertino_icons: ^1.0.8
+  flutter_colorpicker: ^1.1.0
+  csv: ^6.0.0
+  path_provider: ^2.1.2
+  share_plus: ^10.0.0
+  local_auth: ^3.0.0
+  flutter_iconpicker: ^4.0.3
+  connectivity_plus: ^7.0.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/images/
